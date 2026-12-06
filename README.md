@@ -53,8 +53,13 @@ Evidence collected through Elastic Security showed the creation of a staging dir
 ### File Collection and Staging
 <img width="1050" height="372" alt="Staging and Discovery Folder Creation" src="https://github.com/user-attachments/assets/ae79d29b-1da1-4daa-bece-e61b54ce453c" />
 
+### File Copied to Staging folder
+<img width="1248" height="339" alt="File move to Staging Folder" src="https://github.com/user-attachments/assets/3483c750-447c-43ca-8f36-d954e8c13af4" />
+
+
 ### Archive Creation and Relocation
-<img width="1268" height="530" alt="Staging activities" src="https://github.com/user-attachments/assets/85a69bc8-7484-4ac3-a97b-c61ee0f0e0d9" />
+<img width="1257" height="118" alt="Archive and transfer" src="https://github.com/user-attachments/assets/320d7369-6b07-43b1-9136-708df9760312" />
+
 
 ## MITRE ATT&CK Mapping
 
